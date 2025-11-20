@@ -1,4 +1,7 @@
 <?php
+
+// JODER HUGO QUE BIEN PROGRAMAS, PD: Flower Boy y GOBLIN son mis albums favs
+
 $carga = fn($clase) => require("Clases/$clase.php");
 spl_autoload_register($carga);
 // Mi primer fork
